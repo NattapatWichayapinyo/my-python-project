@@ -1,0 +1,9 @@
+PERSON,Nina
+PERSON,Anan
+PERSON,Malee
+SERVICE,10.0
+VAT,7.0
+ITEM,Pizza,350.00,Nina;Anan;Malee
+ITEM,Beer,120.00,Anan
+ITEM,Salad,90.00,Nina;Malee
+PAID,Nina,659.12
